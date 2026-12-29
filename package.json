@@ -1,0 +1,27 @@
+{
+  "name": "duggy-run",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Duggy Run - a 3D bike-vs-dog chase game for the web (CrazyGames)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:poki": "vite --mode poki",
+    "build": "tsc --noEmit && vite build",
+    "build:poki": "tsc --noEmit && vite build --mode poki",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "package": "npm run build && cd dist && rm -f ../duggy-run.zip && zip -qr ../duggy-run.zip .",
+    "package:poki": "npm run build:poki && cd dist-poki && rm -f ../duggy-run-poki.zip && zip -qr ../duggy-run-poki.zip ."
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
